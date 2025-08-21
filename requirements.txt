@@ -1,0 +1,17 @@
+numpy < 2.0.0
+scipy
+soundfile
+matplotlib
+bitarray
+pandas
+cython
+crcmod
+tqdm
+setuptools
+torch
+torchaudio
+rich
+constriction
+prettytable
+encodec
+seaborn
